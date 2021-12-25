@@ -1,1 +1,3 @@
-Welcome to the IF.Japanese wiki!
+# Table of content
+
+1. [Creating .env file](Creating-.env-file)
