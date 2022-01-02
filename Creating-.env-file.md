@@ -1,7 +1,6 @@
 ### `.env`
 
-When you work in development use `.env.development` file content.  
-When you whant to deploy to production paste `.env.production` file content.
+When you work in development use `.env.development` content.  
 
 ---
 
