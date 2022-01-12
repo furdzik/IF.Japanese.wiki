@@ -1,1 +1,1 @@
-IZABELA FURDZIK © 2021 All rights reserved
+IZABELA FURDZIK © 2022 All rights reserved
